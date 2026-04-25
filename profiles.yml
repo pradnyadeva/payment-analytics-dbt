@@ -1,0 +1,11 @@
+payment_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: learning-project-486513
+      dataset: payment_analytics
+      threads: 4
+      keyfile: /Users/pradnyadeva/Downloads/learning-project-486513-47555dc71697.json
+      priority: interactive

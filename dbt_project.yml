@@ -1,0 +1,22 @@
+name: payment_analytics
+
+profile: payment_analytics
+
+seed-paths: ["seeds"]
+model-paths: ["models"]
+macro-paths: ["macros"]
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  # Builds seeds into '<your_schema_name>_raw'
+  payment_analytics:
+    +schema: raw
+
+models:
+  payment_analytics:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
